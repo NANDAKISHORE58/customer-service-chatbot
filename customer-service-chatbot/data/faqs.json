@@ -1,0 +1,82 @@
+{
+  "greeting": {
+    "patterns": ["hi", "hello", "hey", "good morning", "good evening", "start", "begin"],
+    "responses": [
+      "Hello! How can I help you today?",
+      "Hi there! What can I do for you?",
+      "Welcome! What's on your mind?"
+    ]
+  },
+  "refund": {
+    "patterns": ["refund", "return", "money back", "cancel order", "exchange", "get my money", "return item", "how to refund", "reimbursement"],
+    "responses": [
+      "You can request a refund within 30 days of purchase. Just email us your order details.",
+      "Returns are easy—use our online portal or contact support.",
+      "No problem! Refunds process in 5-7 days after verification.",
+      "For exchanges, select a new item during the return process."
+    ]
+  },
+  "shipping": {
+    "patterns": ["shipping", "delivery", "ship", "track order", "tracking", "where is my order", "package status", "delivery time", "when will it arrive"],
+    "responses": [
+      "Standard delivery takes 3-5 business days. Track using your order ID on our site.",
+      "Your package is on the way! Check status at tracking.example.com.",
+      "Express shipping is available for $5 extra—let me know if you'd like that.",
+      "Delays possible due to weather—I'll check your specific order if you provide the ID."
+    ]
+  },
+  "payment": {
+    "patterns": ["payment", "pay", "card", "upi", "credit", "debit", "how to pay", "billing", "invoice", "transaction"],
+    "responses": [
+      "We accept credit/debit cards, UPI, and net banking. Secure and easy!",
+      "Payments are processed via Stripe—your info is safe.",
+      "Need help with payment? Try our one-click checkout.",
+      "For invoice issues, forward it to billing@example.com."
+    ]
+  },
+  "support": {
+    "patterns": ["support", "help", "contact", "agent", "call", "talk to someone", "customer service", "issue", "escalate", "human help", "live chat"],
+    "responses": [
+      "You can reach support at support@example.com or call 1800-000-000 (9 AM-6 PM).",
+      "I'm here to help, but for complex issues, email us!",
+      "Live chat is available on our website during business hours.",
+      "Transferring you to a human agent—hold on! (In a real system, this would connect you.)",
+      "For urgent support, use our app's chat feature."
+    ]
+  },
+  "product": {
+    "patterns": ["product", "item", "buy", "what do you sell", "catalog", "recommend", "features"],
+    "responses": [
+      "We sell electronics, clothing, and books. What category interests you?",
+      "Check our catalog at shop.example.com—top sellers include smartphones and t-shirts.",
+      "Need product recommendations? Tell me your interests!",
+      "All products come with a 1-year warranty."
+    ]
+  },
+  "account": {
+    "patterns": ["account", "login", "password", "reset", "profile", "sign up", "my account"],
+    "responses": [
+      "To reset your password, click 'Forgot Password' on the login page.",
+      "Manage your account at myaccount.example.com—update details anytime.",
+      "New to us? Sign up with email for 10% off your first order!",
+      "Account issues? Verify your email first."
+    ]
+  },
+  "feedback": {
+    "patterns": ["feedback", "review", "suggest", "complaint", "rate", "opinion"],
+    "responses": [
+      "Thanks for your feedback! We value it—email details to feedback@example.com.",
+      "How would you rate us? Your input helps us improve.",
+      "Suggestion noted! We'll review it in our next team meeting.",
+      "Sorry for any issues—please share more so we can fix it."
+    ]
+  },
+  "hours": {
+    "patterns": ["hours", "open", "close", "time", "business hours", "when are you available"],
+    "responses": [
+      "We're open Monday-Friday, 9 AM-6 PM EST. Weekends for chat only.",
+      "Store hours: 10 AM-8 PM daily. Online support 24/7!",
+      "Holidays may vary—check our site for updates."
+    ]
+  }
+}
